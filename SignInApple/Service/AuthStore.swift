@@ -1,8 +1,7 @@
-//
-//  AuthStore.swift
-//  SignInApple
-//
-//  Created by 原里駆 on 2025/08/08.
-//
-
 import Foundation
+
+protocol AuthStore {
+    func saveUserID(_ id: String) throws
+    func loadUserID() -> String?
+    func clear() throws
+}
